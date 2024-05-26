@@ -22,6 +22,8 @@ La zone inclut également un bouton "Modifier le commercial". Ce bouton permet d
 
 1. **Cliquer sur "Modifier le commercial"** : Ce bouton se trouve juste en dessous des informations actuelles du commercial.
 
+<img width="1634" alt="Capture d’écran 2024-05-26 à 21 29 44" src="https://github.com/Scriptor-Group/documentation/assets/4999786/a46e0b8f-3a2f-45b8-a889-3b945706b046">
+
 2. **Sélectionner un nouveau commercial** :
    - Une liste déroulante ou une fenêtre de sélection apparaîtra.
    - Parcourez la liste des commerciaux disponibles et sélectionnez celui que vous souhaitez attribuer à cette affaire.
