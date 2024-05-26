@@ -142,3 +142,33 @@ Pour remplir les informations de contact :
 - Assurez-vous de remplir au moins 4 champs obligatoires pour pouvoir soumettre le formulaire.
 
 En suivant ces étapes, vous pourrez ajouter efficacement un nouveau prospect dans l'ERP, en garantissant que toutes les informations pertinentes sont correctement enregistrées pour un suivi optimal.
+
+# Gestion des prospects
+
+![image](https://github.com/Scriptor-Group/documentation/assets/4999786/d883362a-6021-43d7-8d22-2ebb12cb4004)
+
+## 1. Édition d'un prospect
+En cliquant sur la ligne d'un prospect, vous pouvez accéder à l'édition des informations du prospect. Cela vous permet de mettre à jour les informations existantes ou d'ajouter des détails supplémentaires.
+
+Pour éditer un prospect :
+- **Cliquez sur la ligne du prospect** que vous souhaitez éditer.
+- Une fenêtre ou une nouvelle page s'ouvrira, vous permettant de modifier les informations du prospect.
+- Apportez les modifications nécessaires et enregistrez les changements.
+
+## 2. Création d'une nouvelle affaire
+La fonctionnalité "Nouvelle affaire" permet de créer une nouvelle affaire à partir des informations du prospect sélectionné. Cela est utile pour initier un projet ou une opportunité commerciale basée sur ce prospect.
+
+Pour créer une nouvelle affaire :
+- **Cliquez sur le bouton "Nouvelle affaire"** situé à droite de la ligne du prospect.
+- Une fenêtre ou un formulaire s'ouvrira pour saisir les détails de la nouvelle affaire.
+- Remplissez les informations requises et soumettez le formulaire pour créer l'affaire.
+
+## 3. Suppression d'un prospect
+Cette fonctionnalité permet de supprimer un prospect de la base de données. Cette action est irréversible, il est donc important de confirmer avant de supprimer un prospect.
+
+Pour supprimer un prospect :
+- **Cliquez sur l'icône de suppression** (souvent représentée par une poubelle ou une croix) située à droite de la ligne du prospect.
+- Une boîte de dialogue de confirmation s'ouvrira pour vous demander de confirmer la suppression.
+- Confirmez pour supprimer définitivement le prospect.
+
+En utilisant ces fonctionnalités, vous pouvez efficacement gérer les prospects dans votre ERP Clavus, en tenant à jour les informations, en initiant de nouvelles affaires, et en supprimant les prospects non pertinents.
