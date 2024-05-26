@@ -5,7 +5,7 @@
 ## 1. Informations de base de l'affaire
 Vous trouverez ici les informations de base concernant le prospect en cours, telles que le nom, le prénom, la référence de l'affaire, le numéro de téléphone, etc.
 
-[Tutoriel: Informations de base de l'affaire](/erp/affaire-base)
+[Tutoriel: Informations de base de l'affaire](./erp/affaire-base)
 
 ## 2. Commercial attribué
 Vous trouverez ici les informations concernant le commercial rattaché au prospect, y compris le nom, le prénom, et l'email du commercial.
