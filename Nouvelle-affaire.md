@@ -1,13 +1,11 @@
-# Tutoriel : Ajouter un prospect
+# Tutoriel : Nouvelle affaire
 
 <img width="1676" alt="Capture d’écran 2024-05-26 à 09 53 14" src="https://github.com/Scriptor-Group/documentation/assets/4999786/1c1514ff-502f-4ef6-bdf5-f1fa9e9af7a4">
 
-Dans ce tutoriel, nous allons expliquer chaque étape pour ajouter un prospect en utilisant les captures d'écran fournies. Vous trouverez les informations nécessaires à remplir et les actions à entreprendre pour compléter l'ajout d'un prospect dans l'ERP.
+Dans ce tutoriel, nous allons expliquer chaque étape pour ajouter une nouvelle affaire. Vous trouverez les informations nécessaires à remplir et les actions à entreprendre pour compléter l'ajout d'un prospect dans l'ERP.
 
 > [!TIP]
 > <img width="22" alt="Capture d’écran 2024-05-26 à 09 57 37" src="https://github.com/Scriptor-Group/documentation/assets/4999786/3f06b598-2b69-424b-a6bf-604cdfd29adf"> indique que le champ et un champ obligatoire
-
-
 
 # 1. Informations de base
 
