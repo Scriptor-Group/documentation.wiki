@@ -11,9 +11,8 @@ L'onglet "Gestion des Ventes" dans votre ERP permet de gérer différents aspect
    - Accédez à l'interface principale ou à une fiche affaire.
 
 2. **Naviguer vers l'Onglet Gestion des Ventes**
+   - Assurez-vous d’être présent dans la zone Administration
    - Cliquez sur "Gestion des Ventes" dans la barre de navigation supérieure.
-
-![Onglet Gestion des Ventes](file-path-here)
 
 # Sections Principales de l'Onglet Gestion des Ventes
 
