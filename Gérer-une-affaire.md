@@ -30,4 +30,4 @@ Vous trouverez ici les différentes actions et outils liés à l'affaire en cour
 ## 6. Actions de vie de l'affaire
 Cette section présente les différentes actions permettant de gérer la vie d'une affaire. Vous pouvez, par exemple, demander une visite technique (VT) aux équipes concernées, signaler une affaire comme perdue, ou effectuer d'autres actions en fonction de votre rôle.
 
-[Tutoriel: Actions de vie de l'affaire](./Affaire-‐-Actions)
+[Tutoriel: Actions de vie de l'affaire](./Affaire-‐-Actions-workflow)
