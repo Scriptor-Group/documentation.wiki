@@ -60,7 +60,7 @@ Cette interface vous permet de générer des documents en utilisant des modèles
 ## Ajouter un model
 
 Afin d'ajouter un model, vous pouvez utiliser le tutoriel suivant :
-[Ajouter un model](./add-document-model)
+[Ajouter un model](./Module-‐-Ajouter-model-document)
 
 # Conclusion
 
